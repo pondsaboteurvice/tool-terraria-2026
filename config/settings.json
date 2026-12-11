@@ -1,0 +1,15 @@
+{
+  "build": "pb28-23bed4",
+  "stack": [
+    "rust",
+    "lua",
+    "javascript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 316,
+  "rev": "hqna-2e60"
+}
