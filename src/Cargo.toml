@@ -1,0 +1,7 @@
+[package]
+name = "tool_terraria_2026"
+version = "0.1.3"
+edition = "2021"
+
+[dependencies]
+# qkt7-5028
